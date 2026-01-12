@@ -1,0 +1,9 @@
+
+{
+  "name": "Application Management System (AMS)",
+  "description": "A high-performance, Vercel-inspired job and internship tracking system with AI-powered application insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
